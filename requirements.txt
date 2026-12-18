@@ -1,0 +1,10 @@
+# Core dependency manifest for NijerLLM.
+# Note: Install CUDA-enabled PyTorch from https://download.pytorch.org/whl/cu132
+# (or your driver-matching cu128/cu130/cu132 wheel) before running pip install -r requirements.txt
+# so pip preserves the GPU-enabled torch build instead of pulling a CPU wheel.
+torch
+tokenizers
+numpy
+tqdm
+matplotlib
+streamlit

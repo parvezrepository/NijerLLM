@@ -1,0 +1,28 @@
+# Byte-compiled / Python caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Large raw, cleaned, and binary datasets (keep small data/sample_bn.txt and data/tokenizer.json!)
+data/*.bz2
+data/*.part
+data/train.txt
+data/val.txt
+data/*.bin
+
+# Large model checkpoints (host ckpt_best.pt on Hugging Face Hub instead of GitHub)
+checkpoints/*.pt
+checkpoints/**/*.pt
+checkpoints/*.part
+checkpoints/smoke/
+
+# Local IDE / snapshot artifacts
+.snapshots/
+.DS_Store
+Thumbs.db
